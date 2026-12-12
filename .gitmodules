@@ -4,3 +4,6 @@
 [submodule "api"]
 	path = api
 	url = https://github.com/jacosft/accord-commercial-api.git
+[submodule "mobile"]
+	path = mobile
+	url = https://github.com/slenv/accord-mobile.git
